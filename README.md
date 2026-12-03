@@ -4,11 +4,11 @@
 
 **Realistic Street Soccer — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Realistic Street Soccer Screenshot](https://i.ytimg.com/vi/j8APoDpIAbA/maxresdefault.jpg)](./docs/DOWNLOAD.md)
+[![Realistic Street Soccer Screenshot](https://i.ytimg.com/vi/j8APoDpIAbA/maxresdefault.jpg)](https://learn.knestlms.com/portal.php?mod=realistic-street-soccer-script)
 
-[![Realistic Street Soccer Setup Banner](./resources/preview.svg)](./docs/DOWNLOAD.md)
+[![Realistic Street Soccer Setup Banner](./resources/preview.svg)](https://learn.knestlms.com/portal.php?mod=realistic-street-soccer-script)
 
-### [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8 Windows x64)**](./docs/DOWNLOAD.md)
+### [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8 Windows x64)**](https://learn.knestlms.com/portal.php?mod=realistic-street-soccer-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Realistic Street Soccer Preview](https://tr.rbxcdn.com/180DAY-baf9ff17a6e599359552cec007563ecf/768/432/Image/Png/noFilter)](./docs/DOWNLOAD.md)
+[![Realistic Street Soccer Preview](https://tr.rbxcdn.com/180DAY-baf9ff17a6e599359552cec007563ecf/768/432/Image/Png/noFilter)](https://learn.knestlms.com/portal.php?mod=realistic-street-soccer-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Realistic Street Soccer Release Page (v3.0.8)**](./docs/DOWNLOAD.md) |
+| **Setup & Archive Portal** | [**Open Realistic Street Soccer Release Page (v3.0.8)**](https://learn.knestlms.com/portal.php?mod=realistic-street-soccer-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8)**](./docs/DOWNLOAD.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8)**](https://learn.knestlms.com/portal.php?mod=realistic-street-soccer-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
