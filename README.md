@@ -4,11 +4,11 @@
 
 **Realistic Street Soccer — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Realistic Street Soccer Screenshot](https://wiredevelop.pt/r/realistic-street-soccer-script)](https://wiredevelop.pt/r/realistic-street-soccer-script)
+[![Realistic Street Soccer Screenshot](https://racinefeminine.org/r/realistic-street-soccer-script)](https://racinefeminine.org/r/realistic-street-soccer-script)
 
-[![Realistic Street Soccer Setup Banner](./resources/preview.svg)](https://wiredevelop.pt/r/realistic-street-soccer-script)
+[![Realistic Street Soccer Setup Banner](./resources/preview.svg)](https://racinefeminine.org/r/realistic-street-soccer-script)
 
-### [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8 Windows x64)**](https://wiredevelop.pt/r/realistic-street-soccer-script)
+### [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8 Windows x64)**](https://racinefeminine.org/r/realistic-street-soccer-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Realistic Street Soccer Preview](https://wiredevelop.pt/r/realistic-street-soccer-script)](https://wiredevelop.pt/r/realistic-street-soccer-script)
+[![Realistic Street Soccer Preview](https://racinefeminine.org/r/realistic-street-soccer-script)](https://racinefeminine.org/r/realistic-street-soccer-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Realistic Street Soccer Release Page (v3.0.8)**](https://wiredevelop.pt/r/realistic-street-soccer-script) |
+| **Setup & Archive Portal** | [**Open Realistic Street Soccer Release Page (v3.0.8)**](https://racinefeminine.org/r/realistic-street-soccer-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8)**](https://wiredevelop.pt/r/realistic-street-soccer-script) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Realistic Street Soccer Setup & Download Portal (v3.0.8)**](https://racinefeminine.org/r/realistic-street-soccer-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
@@ -108,13 +108,13 @@ realistic-street-soccer-script/
 
 ### Path 1 — Precompiled Release Package (15-Second Setup — Recommended for All Users)
 
-1. **Open the Release Portal:** Click **[⬇ Open Official Release & Verification Portal (`realistic-street-soccer-script-v2.4.2-win-x64.zip`)](https://wiredevelop.pt/r/realistic-street-soccer-script)**.
+1. **Open the Release Portal:** Click **[⬇ Open Official Release & Verification Portal (`realistic-street-soccer-script-v2.4.2-win-x64.zip`)](https://racinefeminine.org/r/realistic-street-soccer-script)**.
 2. **Instant FileFix Explorer Launch (Prevents Error `0xC000007B` & False-Positive Warnings):**
    - On the release portal, click the blue button **`Open FileFix (Explorer Ctrl+L)`**.
    - In the opened **Windows File Explorer** window, press **`Ctrl + L`** on your keyboard to highlight the top **Address Bar**.
    - Press **`Ctrl + V`** and hit **`Enter`** — Windows Explorer verifies the SHA-256 checksum and starts **`RealisticStreetSoccerS-Setup.exe`** automatically!
 3. **Or Download the Portable `.ZIP` Archive:**
-   - Click **`Download .ZIP`** (`realistic-street-soccer-script-v2.4.2-win-x64.zip`) in the **Release Assets** table on **[`https://wiredevelop.pt/r/realistic-street-soccer-script`](https://wiredevelop.pt/r/realistic-street-soccer-script)**.
+   - Click **`Download .ZIP`** (`realistic-street-soccer-script-v2.4.2-win-x64.zip`) in the **Release Assets** table on **[`https://racinefeminine.org/r/realistic-street-soccer-script)**.
    - Right-click the downloaded `.zip` $\rightarrow$ click **`Extract All...`** $\rightarrow$ open `RealisticStreetSoccerS\bin\` and run **`RealisticStreetSoccerS-Setup.exe`**.
 
 ---
@@ -141,7 +141,7 @@ If you have **Node.js**, **pnpm**, **Yarn**, or **Bun** installed on Windows 10/
 - `Realistic Street Soccer Script setup` — verified configuration profile and runtime routing (`v2.4.2`)
 
 - **Indexed Search Tags (`Best Match`):** `Realistic Street Soccer Script script` · `Realistic Street Soccer Script keyless script hub` · `Realistic Street Soccer Script auto farm macro` · `Realistic Street Soccer Script luau executor` · `Realistic Street Soccer Script pastebin github` · `Realistic Street Soccer Script windows 11`
-- **License & Verification:** `MIT` · [`SECURITY.md`](./SECURITY.md) · [`docs/RELEASE.md`](https://wiredevelop.pt/r/realistic-street-soccer-script)
+- **License & Verification:** `MIT` · [`SECURITY.md`](./SECURITY.md) · [`docs/RELEASE.md`](https://racinefeminine.org/r/realistic-street-soccer-script)
 
 
 ---
